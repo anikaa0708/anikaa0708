@@ -1,5 +1,29 @@
 # 💫 About Me:
-Aspiring AI/ML Engineer | Python Developer | Machine Learning Enthusiast | Building Real-World AI Solutions
+👋 Hi, I'm Anika Shrivastava!
+
+🎓 B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning.
+
+🤖 Aspiring AI/ML Engineer passionate about building intelligent solutions using Machine Learning, Deep Learning, and Python.
+
+💻 Currently working with:
+
+Python | NumPy | Pandas | Scikit-learn
+
+Machine Learning | Deep Learning | Data Analytics
+
+Flask | SQL | HTML | CSS
+
+Git & GitHub
+
+🚀 What I'm doing:
+
+Building real-world AI/ML projects.
+
+Exploring Neural Networks and AI Automation.
+
+Strengthening Data Structures & Algorithms.
+
+Continuously learning and improving my technical skills.
 
 
 ## 🌐 Socials:
